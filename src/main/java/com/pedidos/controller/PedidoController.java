@@ -1,12 +1,13 @@
-package com.example.pedidos.controller;
+package com.pedidos.controller;
 
-import com.example.pedidos.dtos.PedidoRequest;
-import com.example.pedidos.dtos.PedidoResponse;
-import com.example.pedidos.service.PedidoService;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
+
+import com.pedidos.dtos.PedidoRequest;
+import com.pedidos.dtos.PedidoResponse;
+import com.pedidos.service.PedidoService;
 
 @RestController
 @RequestMapping("/pedidos")

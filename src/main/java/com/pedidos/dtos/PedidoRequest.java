@@ -1,4 +1,4 @@
-package com.example.pedidos.dtos;
+package com.pedidos.dtos;
 
 public class PedidoRequest {
 
