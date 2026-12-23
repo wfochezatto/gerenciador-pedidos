@@ -1,5 +1,7 @@
 package com.pedidos.dtos;
 
-public record PedidoResponse(String mensagem, String cliente) {
+import com.pedidos.model.StatusPedido;
+
+public record PedidoResponse(Long id, String cliente, StatusPedido status) {
 
 }
